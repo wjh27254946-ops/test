@@ -1,21 +1,68 @@
 {
   "office": {
-    "name": "",
-    "ceo": "",
-    "position": "대표 공인중개사",
-    "phone": "",
-    "mobile": "",
-    "regNo": "",
+    "name": "고연부동산공인중개사 사무소",
+    "ceo": "우정희",
+    "position": "소속공인중개사",
+    "phone": "02-921-8722",
+    "mobile": "010-2725-4946",
+    "regNo": "11230-2026-00047",
     "bizNo": "",
-    "address": "",
+    "address": "서울시 동대문구 안암동 148",
     "kakao": "",
     "slogan": "",
     "callMobile": true,
     "logo": "",
     "photo": ""
   },
-  "area": "",
-  "color": "#1f5fd1",
-  "regions": [],
-  "groups": []
+  "area": "제기",
+  "color": "#d7334b",
+  "regions": [
+    {
+      "code": "11230",
+      "name": "서울 동대문구"
+    }
+  ],
+  "groups": [
+    {
+      "name": "신설",
+      "code": "11230",
+      "dongs": [
+        "신설동"
+      ]
+    },
+    {
+      "name": "용두",
+      "code": "11230",
+      "dongs": [
+        "용두동"
+      ]
+    },
+    {
+      "name": "제기",
+      "code": "11230",
+      "dongs": [
+        "제기동"
+      ]
+    },
+    {
+      "name": "청량리",
+      "code": "11230",
+      "dongs": [
+        "청량리동"
+      ]
+    },
+    {
+      "name": "회기",
+      "code": "11230",
+      "dongs": [
+        "회기동"
+      ]
+    }
+  ],
+  "news": {
+    "extra": [
+      "고려대역",
+      "안암역"
+    ]
+  }
 }
